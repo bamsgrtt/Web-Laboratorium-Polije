@@ -1,0 +1,60 @@
+/* HERO */
+/* HERO */
+.hero-section {
+    position: relative;
+    height: 420px;
+    background: url('../img/hero.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 0, 0, 0.35);
+}
+
+.hero-section .hero-content {
+    position: relative;
+    color: #fff;
+    text-align: center;
+}
+.pub-card {
+    border: none;
+    border-radius: 18px;
+    padding: 25px;
+    background: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    transition: all .25s ease;
+}
+
+.pub-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.pub-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #1a1a1a;
+}
+
+.pub-meta {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.btn-download {
+    border-radius: 12px;
+    padding: 8px 18px;
+    background-color: #ff0000; /* contoh agar sesuai tema header */
+    color: white;
+    border: none;
+    transition: background .25s ease;
+}
+
+.btn-download:hover {
+    background-color: #bf0000; /* lebih gelap saat hover */
+}
